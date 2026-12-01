@@ -1,4 +1,4 @@
-# Tasks API
+# Tasks Manager API
 
 A REST API for personal task management, built with **FastAPI** and **SQLAlchemy**. Each user has their own private task list, protected by token-based authentication, optional two-factor authentication (TOTP), and a password reset flow.
 
